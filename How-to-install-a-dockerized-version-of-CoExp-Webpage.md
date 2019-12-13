@@ -1,4 +1,4 @@
-# CoExp + Docker
+# How to install a dockerized version of CoExp Webpage
 
 All the commands shown in this document have been tested in a Ubuntu18.04 machine.
 
