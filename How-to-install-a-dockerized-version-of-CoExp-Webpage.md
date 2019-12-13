@@ -44,7 +44,7 @@ To download the docker image that contains the UI or front-end of the CoExp Webp
 $ sudo docker pull soniaruiz/coexp:ui
 ```
 
-## Use Docker-Composer 
+## Use Docker-Composer to build the images
 
 Use the following command to execute both images of CoExp together:
 ```console
