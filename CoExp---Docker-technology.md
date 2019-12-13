@@ -43,3 +43,24 @@ To download the docker image that contains the UI or front-end of the CoExp Webp
 ```console
 $ sudo docker pull soniaruiz/coexp:ui
 ```
+
+## Use Docker-Composer 
+
+Use the following command to execute both images of CoExp together:
+```console
+$ docker-compose up
+```
+
+To test whether the execution has been correct: 
+1. By command (these commands should return a raw-formatted response):
+```console
+$ curl "http://localhost:8500/"
+$ curl "http://localhost:8800/getNetworkCategories"
+```
+
+2. To test it by using the browser, type the following URL into the address bar:
+```console
+http://localhost:8500/
+```
+
+If everything has gone as expected, you should now be able to visualize your dockerized version of the CoExp webpage in your browser.
