@@ -1,4 +1,6 @@
-# USEFUL COMMANDS – For Ubuntu 18.04
+# CoExp + Docker
+
+All the commands shown in this document have been tested in a Ubuntu18.04 machine.
 
 ## Software requirements
 To download/fetch new versions of packages existing on the machine:
@@ -32,12 +34,12 @@ $ docker-compose --version
 
 ## Download Docker images of CoExp
 
-We first download the image that contains the backend of the CoExp Webpage:
+To download the docker image that contains the back-end of the CoExp Webpage:
 ```console
 $ sudo docker pull soniaruiz/coexp:r-lite
 ```
 
-Secondly, we download the image that contains the UI or frontend of the CoExp Webpage:
+To download the docker image that contains the UI or front-end of the CoExp Webpage:
 ```console
 $ sudo docker pull soniaruiz/coexp:ui
 ```
