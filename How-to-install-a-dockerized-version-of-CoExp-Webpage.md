@@ -48,7 +48,7 @@ $ sudo docker pull soniaruiz/coexp:ui
 
 Use the following command to execute both images of CoExp together:
 ```console
-$ docker-compose up
+$ sudo docker-compose up
 ```
 
 To test whether the execution has been correct: 
