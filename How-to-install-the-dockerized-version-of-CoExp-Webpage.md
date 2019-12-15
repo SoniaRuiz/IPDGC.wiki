@@ -1,4 +1,4 @@
-# How to install a dockerized version of CoExp Webpage
+# How to install the dockerized version of CoExp Webpage
 
 All the commands shown in this document have been tested in a Ubuntu18.04 machine.
 
@@ -54,13 +54,13 @@ $ sudo docker-compose up
 To test whether the execution has been correct: 
 1. By command (these commands should return a raw-formatted response):
 ```console
-$ curl "http://localhost:8500/"
+$ curl "http://localhost:80/"
 $ curl "http://localhost:8800/getNetworkCategories"
 ```
 
 2. To test it by using the browser, type the following URL into the address bar:
 ```console
-http://localhost:8500/
+http://localhost:80/
 ```
 
 If everything has gone as expected, you should now be able to visualize your dockerized version of the CoExp webpage in your browser.
