@@ -42,4 +42,9 @@ To remove all orphaned containers:
 $ sudo docker rm $(sudo docker ps -a -q)
 ```
 
+To enter inside a container in execution:
+```console
+$ sudo docker exec -it name_container /bin/sh
+```
+
 
