@@ -1,15 +1,13 @@
-# How to install the dockerized version of CoExp Webpage
-
 All the commands shown in this document have been tested in a Ubuntu18.04 machine.
 
-## Software requirements
+## Software requirements - Preparing the machine for Docker
 To download/fetch new versions of packages existing on the machine:
 
 ```console
 $ sudo apt update
 $ sudo apt upgrade
 ```
-*curl* is a tool used in command lines or scripts to transfer data. To install it on the machine:
+*curl* is a tool used in command-line interfaces and scripts to transfer data. To install *curl* on the machine:
 
 ```console
 $ sudo apt install curl
@@ -32,7 +30,7 @@ $ sudo chmod +x /usr/local/bin/docker-compose
 $ docker-compose --version
 ```
 
-## Download Docker images of CoExp
+## Downloading the Docker images of CoExp
 
 To download the docker image that contains the back-end of the CoExp Webpage:
 ```console
@@ -44,7 +42,7 @@ To download the docker image that contains the UI or front-end of the CoExp Webp
 $ sudo docker pull soniaruiz/coexp:ui
 ```
 
-## Use Docker-Composer to build the images
+## Using Docker-Composer to build the docker images
 
 Use the following command to execute both images of CoExp together:
 ```console
