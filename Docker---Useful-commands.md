@@ -1,5 +1,3 @@
-# Docker - Useful commands
-
 This page contains a list with some of the most common commands of Docker.
   
   To download a Docker image from Docker Hub:
